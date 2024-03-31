@@ -1,3 +1,5 @@
+A collection of quality resources on engine design concepts. [IN PROGRESS]
+
 ### Rendering
 
 * [learnOpenGL.com](https://learnopengl.com) !!!START HERE
